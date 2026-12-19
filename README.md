@@ -47,3 +47,13 @@ Author
 Bisola Hannah
 
 Data Analytics | Business Intelligence | Data Visualization.
+
+## Dashboard Preview
+
+### 1. Churn Overview
+![Hannah Bisola Project](Churnoverview.png)
+
+### 2. Customer Behaviour Analysis
+![Hannah Bisola final Project](customerbehaviouranalysis.png)
+
+
