@@ -46,4 +46,4 @@ Author
 
 Bisola Hannah
 
-Data Analytics | Business Intelligence | Data Visualization
+Data Analytics | Business Intelligence | Data Visualization.
