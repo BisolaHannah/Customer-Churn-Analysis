@@ -51,9 +51,9 @@ Data Analytics | Business Intelligence | Data Visualization.
 ## Dashboard Preview
 
 ### 1. Churn Overview
-![Hannah Bisola Project](Churnoverview.png)
+![Hannah Bisola Project](Churnoverview.PNG)
 
 ### 2. Customer Behaviour Analysis
-![Hannah Bisola final Project](customerbehaviouranalysis.png)
+![Hannah Bisola final Project](Customerbehaviouranalysis.PNG)
 
 
